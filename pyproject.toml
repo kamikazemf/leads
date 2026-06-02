@@ -1,0 +1,36 @@
+[project]
+name = "lead-gen-realestate-backend"
+version = "0.1.0"
+description = "Omnichannel Multi-Agent Lead Gen for Real Estate"
+authors = [
+    { name = "Asher", email = "asher@example.com" }
+]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy[asyncio]",
+    "alembic",
+    "asyncpg",
+    "pydantic-settings",
+    "python-dotenv",
+    "twilio",
+    "langgraph",
+    "langchain",
+    "langchain-anthropic",
+    "mcp",
+    "langchain-google-genai",
+    "langchain-openai",
+    "qdrant-client",
+    "pgvector",
+    "httpx",
+    "celery",
+    "redis",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+    "black",
+]
